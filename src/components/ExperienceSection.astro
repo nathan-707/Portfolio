@@ -1,6 +1,16 @@
 ---
 const experiences = [
   {
+    title: "Software Engineering Co-op",
+    company: "Diversified Automation",
+    location: null,
+    date: "August 2026 - December 2026",
+    description: [
+      "Supported on-site controls engineering work for industrial automation projects.",
+      "Worked on site alongside engineering teams on the installation and troubleshooting of automated equipment."
+    ]
+  },
+  {
     title: "Web Development Intern",
     company: "RedTag Digital",
     location: "Louisville, KY",
@@ -34,7 +44,7 @@ const experiences = [
             <h3>{exp.title}</h3>
             <span class="date">{exp.date}</span>
           </div>
-          <h4 class="company">{exp.company} <span class="location">| {exp.location}</span></h4>
+          <h4 class="company">{exp.company} {exp.location && <span class="location">| {exp.location}</span>}</h4>
           <ul class="task-list">
             {exp.description.map((item) => (
               <li>{item}</li>

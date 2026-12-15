@@ -31,14 +31,14 @@ const timelineYears = [
           },
           {
             heading: "PCB Layout and Design",
-            text: ["Designed, ordered, and assembled a custom Printed Circuit Board (PCB) to handle power distribution, microcontroller interfacing, and LED drivers.", "Ensured precise routing for signal integrity and reliable operation of the clock's components."],
+            text: ["Designed, ordered, and assembled a custom Printed Circuit Board (PCB) in Autodesk EAGLE to handle power distribution, microcontroller interfacing, and LED drivers.", "Ensured precise routing for signal integrity and reliable operation of the clock's components."],
             image: "/images/smart_clock_pcb.png",
             imageAlt: "Custom Printed Circuit Board Layout for Smart Clock",
             imageLeft: true,
           },
           {
             heading: "Schematic",
-            text: ["Architected the complete electrical schematic integrating an ESP32 microcontroller.", "Planned the circuitry to support real-time weather updates, LED control, and seamless internet connectivity."],
+            text: ["Architected the complete electrical schematic integrating an ESP32-S3 microcontroller.", "Planned the circuitry to support real-time weather updates, LED control, and seamless internet connectivity."],
             image: "/images/smart_clock_schematic.png",
             imageAlt: "Electrical Schematic Design for Smart Clock",
             imageLeft: false,
@@ -183,7 +183,7 @@ const timelineYears = [
           },
           {
             heading: "Hardware & Sensor Integration",
-            text: ["Powered by an ESP32 microcontroller that manages a complex array of peripherals and sensors.", "Integrated water quality monitoring (TDS and temperature), a water level sensor, automated bubbler control, and a feeding alert system.", "Has custom warning light and manual feeding button to alert user when its been too long since last feeding."],
+            text: ["Powered by an ESP32 microcontroller that manages a complex array of peripherals and sensors.", "Integrated real-time water quality monitoring (pH, dissolved solids/TDS, turbidity, and temperature), a water level sensor, automated bubbler control, and a feeding alert system.", "Has custom warning light and manual feeding button to alert user when its been too long since last feeding."],
             image: "/images/aquarium_wiring.jpg",
             imageAlt: "Detailed Wiring and Sensor Integration within the Smart Aquarium",
             imageLeft: true,
@@ -197,7 +197,7 @@ const timelineYears = [
           },
           {
             heading: "Software & iOS Connectivity",
-            text: ["Integrated Apple's AccessorySetupKit for secure, seamless Bluetooth and Wi-Fi pairing directly from an iOS device.", "Created a custom iOS companion app using SwiftUI to control the aquarium, schedule automated feeding times, and monitor water parameters in real-time."],
+            text: ["Integrated Apple's AccessorySetupKit for secure, seamless Bluetooth Low Energy (BLE) pairing directly from an iOS device.", "Created a custom iOS companion app using SwiftUI to control the aquarium, schedule automated feeding times, and monitor water parameters in real-time."],
             doubleImages: ["/images/aquarium_app_finding.png", "/images/aquarium_app_dashboard.png"],
             doubleAlts: ["iOS Device Pairing with Smart Aquarium via Apple AccessorySetupKit", "Companion iOS Application Dashboard Built with SwiftUI"],
             imageLeft: true,
